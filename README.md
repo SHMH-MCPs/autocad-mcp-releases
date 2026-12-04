@@ -39,3 +39,13 @@ AutoCAD-based products (Civil 3D, Architecture …) run the plug-in as plain Aut
 
 AutoCAD is a trademark of Autodesk, Inc. AutoCAD MCP is not affiliated with or endorsed by Autodesk. Nothing of Autodesk is
 included: the plug-in uses the AutoCAD installed and licensed on your PC.
+
+## Install with an AI agent
+
+Claude Code, Codex, Cursor, Gemini CLI, Cline or any AI assistant that can run commands on your Windows PC can install
+AutoCAD MCP for you, unattended and without administrator rights. Paste this into it:
+
+> Install AutoCAD MCP on this Windows PC for me, following https://aecomcps.com/install/autocad.md. Then tell me what to restart.
+
+The steps it follows are in [llms-install.md](llms-install.md) (also at https://aecomcps.com/install/autocad.md). You then
+sign in once in the window that opens and restart your AI assistant.
